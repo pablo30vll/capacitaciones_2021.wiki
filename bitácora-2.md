@@ -1,0 +1,2 @@
+En este desafío el problema fue escribir un código para que el duckiebot se pudiera mover dentro del simulador además de aprender a usar GitHub para poder subir nuestros archivos.
+Del desafío logré realizar lo pedido, y aprendí sobre los diferentes conceptos vistos en clase, los cuales fueron muy útiles para poder realizar el desafío, Aprendí como funcionaba el movimiento del duckiebot y como se relacionan las variables. El desafío lo enfrenté con lo visto en clases y los horarios de consulta
